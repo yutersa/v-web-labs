@@ -1,84 +1,16 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Магазин Одежды</title>
-  <link rel="stylesheet" href="/src/style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
-</head>
-<body>
-
-  <header class="header">
-    <div class="container header__container">
-      <a href="/index.html" class="header__logo">
-        <img src="/home.svg" alt="Главная" class="header__icon">
-      </a>
-      <div class="search-bar-wrapper">
-        <div class="search-bar">
-          <img src="/search.svg" alt="Поиск" class="search-bar__icon">
-          <input type="text" id="searchInput" placeholder="Поиск...">
-        </div>
-        <div id="search-results" class="search-results"></div>
-      </div>
-      <div class="header__actions">
-        <a href="#"><img src="/liked.svg" alt="Избранное" class="header__icon"></a>
-        <a href="/cart.html"><img src="/cart.svg" alt="Корзина" class="header__icon"></a>
-      </div>
-    </div>
-  </header>
-  
-  <main class="main-content">
-    <div class="container">
-      <div class="mobile-search-wrapper">
-        <div class="search-bar-wrapper">
-          <div class="search-bar">
-            <img src="/search.svg" alt="Поиск" class="search-bar__icon">
-            <input type="text" id="mobileSearchInput" placeholder="Поиск...">
-          </div>
-          <div id="mobile-search-results" class="search-results"></div>
-        </div>
-      </div>
-
-      <section class="products-section">
-        <h2 class="section-title">Худи</h2>
-        <div class="product-grid" id="hoodies-grid">
-        </div>
-      </section>
-
-      <section class="products-section">
-        <h2 class="section-title">Шорты</h2>
-        <div class="product-grid" id="shorts-grid">
-        </div>
-      </section>
-    </div>
-  </main>
-  
-  <footer class="footer-desktop">
-    <div class="container">
-      <p>© 2025 Магазин</p>
-      <a href="#">Политика и безопасность</a>
-      <a href="#">Cookie</a>
-    </div>
-  </footer>
-
-  <nav class="footer-mobile">
-    <a href="/index.html" class="footer-mobile__link footer-mobile__link--active">
-      <img src="/home.svg" alt="">
-      <span>Главная</span>
-    </a>
-    <a href="#" class="footer-mobile__link">
-      <img src="/liked.svg" alt="">
-      <span>Избранное</span>
-    </a>
-    <a href="/cart.html" class="footer-mobile__link">
-      <img src="/cart.svg" alt="">
-      <span>Корзина</span>
-    </a>
-  </nav>
-
-  <script type="module" src="/src/main.ts"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/home.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Магазин Одежды</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
